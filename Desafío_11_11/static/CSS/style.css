@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f8fb; 
+}
+
+h1 {
+    font-size: 40px;
+    color: white;
+    font-weight: 700;
+    margin: 0;
+}
+
+p {
+    color: white;
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.main-header {
+    background-color: #ff1493;
+    display: flex;
+    justify-content: center;
+    flex-direction: column; 
+    align-items: center;
+    padding: 10px;
+}
+
+.navbar {
+    background-color: #ff99e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    }
+
+.navbar ul {
+    list-style-type: none;
+    color: white;
+    display: flex;
+    justify-content: center;
+    }
+
+.navbar ul li {
+    margin-right: 70px;
+
+}
+
+.nav-links li a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links li a:hover {
+    color: red;
+}
+
+.main-section {
+    background-color: white;
+    width: 85%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Tarjeta de introducción */
+.intro-card {
+    background-color: #ff1493;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 6px;
+    margin-bottom: 30px;
+}
+
+.intro-card h2 {
+    margin: 0 0 10px;
+    font-size: 22px;
+}
+
+/* Contenedor de tarjetas */
+.cards-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Tarjetas individuales */
+.card {
+    background-color: #ff4fc3;
+    color: white;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+.card h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+

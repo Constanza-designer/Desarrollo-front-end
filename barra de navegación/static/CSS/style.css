@@ -1,0 +1,50 @@
+body {
+    width: 100%;
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.navbar {
+    background-color: red;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    box-shadow: 0 4 px 20px rgba(0,0,0,0.2);
+}
+
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 40px;
+    font-weight: bold;
+    padding: 20px;
+    display: inline-block;
+}
+
+.nav-links {
+    list-style-type: none;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.nav-links li {
+    margin-right: 25px;
+
+}
+
+.nav-links li a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-links li a:hover {
+    color: greenyellow;
+}
