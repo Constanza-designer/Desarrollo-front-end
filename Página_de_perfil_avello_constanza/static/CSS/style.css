@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+}
+
+/* Aqui comienzan los estilos de la barra de navegación*/
+
+.navbar {
+    background-color: #333333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.nav-title {
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+.nav-links a {
+    margin-right: 25px;
+
+}
+
+.nav-links a:hover {
+    color: greenyellow;
+}
+
+.btn-sesion {
+    background-color: #00bbd4;
+    color: white;
+    border: none;
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-sesion:hover {
+    background-color: #009db1;
+}
+
+.principal {
+    display:flex;
+}
+
+/* Aqui comienzan los estilos del perfil*/
+
+.container-card {
+    border-radius: 15px;
+    box-shadow: 0 8px 20px 0 rgba(0, 0, 0, 0.08), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin: 25px;
+}
+
+.barra-superior {
+    width: 100%;
+    height: 120px; /*alto de la barra celeste*/
+    background: #00bcd4;
+    border-radius: 15px 15px 0 0;
+    position: relative;
+}
+
+.container-img-perfil {
+    position: absolute;
+    top: 40px; /*movimiento de la foto en el eje Y*/
+    left: 70px; /*movimiento de la foto en el eje X*/
+}
+
+.perfil-img {
+    height: 200px; 
+    width: 200px;
+    border-radius: 50%; /*coloca en circulo la foto*/
+    border: 8px solid #fff; /* le da un contorno blanco a la foto*/
+}
+
+.container-info {
+    padding: 160px 55px 55px 70px;
+}
+
+.text-titulo {
+    font-weight: bold;
+}
+
+.btn-perfil {
+    background-color: white;
+    border: none;
+    color: #2181ff;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/*Aqui comienza Información Educación*/
+
+.container-info-edu {
+    padding: 40px;
+}
+
+/* Aqui comienzan los estilos de Solicitudes de conexión*/
+
+.container-fotos {
+    width: 320px;
+    padding: 30px;
+}
+
+.container-avatar {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.content-data-img {
+    width: 100%;
+    padding-left: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 200px;
+    cursor: pointer;
+}
+
+.content-btns {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.avatar-cuadrado {
+    border: 2px solid #00bcd4;
+    border-radius: 10px;
+}
+
+.avatar-redondo {
+    border: 1px solid black;
+    border-radius: 50%;
+}
+
+.container-info-soli {
+    font-size: 10px;
+}

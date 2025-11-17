@@ -1,0 +1,66 @@
+/* Fondo degradado */
+body {
+  background: linear-gradient(135deg, #f5deb3, #d2b48c, #a0522d);
+  color: #2c1a0e;
+  font-family: "Georgia", serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor general centrado */
+.contenido {
+  width: 80%;            /* ocupa el 80% del ancho de pantalla */
+  max-width: 1000px;     /* no más de 1000px */
+  margin: 0 auto;        /* centra horizontalmente */
+  text-align: center;    /* centra todo el texto */
+}
+
+/* Imágenes */
+img {
+  width: 250px;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+  border-radius: 5px;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  text-align: center;
+}
+
+/* Navegación */
+nav {
+  margin: 15px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #4a2b0f;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+/* Libros destacados */
+.libro {
+  margin-bottom: 40px;
+}
+
+/* Tabla */
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px 20px;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 15px;
+  font-size: 14px;
+  border-top: 1px solid #00000033;
+}

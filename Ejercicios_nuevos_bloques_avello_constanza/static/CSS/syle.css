@@ -1,0 +1,45 @@
+.container {
+    width: 950px;
+    background-color: #eaeaea;
+    margin: 0 auto;
+    /*padding: 20px;*/
+}
+
+.top-nav {
+    height: 150px;
+    background-color: #ffcc00;
+    /*margin-bottom:10px; + flez: 0 0 100%*/
+}
+
+.side-nav {
+    height: 380px;
+    width: 225px;
+    background-color: #66ccff;
+    margin: 10px;
+    display: inline-block; /* aquí no le coloco*/
+}
+
+.main {
+    height: 400px;
+    width: 700px;
+    background-color:deeppink;
+    display: inline-block; /* aqui tampoco y el de abajo tampoco*/
+    vertical-align: top;
+}
+
+.sub-content {
+    height: 200px;
+    width: 210px;
+    background-color:mediumblue;
+    display: inline-block; /*busque otros inline para que me pudiera funcionar y aparezcan los bloques separados */
+    margin: 10px;
+
+}
+
+#advertisement {
+    height: 120px;
+    width: 660px;
+    background-color: #33cc33;
+    margin: 10px;
+    display: inline-block;
+}
